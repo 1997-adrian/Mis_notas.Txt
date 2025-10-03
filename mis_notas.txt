@@ -1,0 +1,3 @@
+Hoy aprendi como manejar archivos de texto en Java.
+Es importante cerrar los recursos para evitar fugas de memoria.
+La programacion me permite resolver problemas de forma logica y creativa.
